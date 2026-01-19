@@ -358,12 +358,17 @@
   .mainContent {
     max-width: calc(100% - 337px - 25px);
   }
-  
+
+  .usersTabContainer {
+    width: 100%;
+    max-width: 901px;
+  }
+
   .tableContainer {
     width: 100%;
     max-width: 901px;
   }
-  
+
   .table {
     width: 100%;
   }
