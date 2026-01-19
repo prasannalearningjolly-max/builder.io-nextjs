@@ -262,6 +262,35 @@
   color: #FFF;
 }
 
+/* Users Tab */
+.usersTabContainer {
+  width: 901px;
+}
+
+.usersTabHeader {
+  margin-bottom: 32px;
+}
+
+.usersTabTitle {
+  color: #545F71;
+  font-family: Inter, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 36px;
+  letter-spacing: -0.64px;
+  margin: 0 0 8px 0;
+}
+
+.usersTabSubtitle {
+  color: #9BA5B7;
+  font-family: Inter, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 22px;
+  letter-spacing: -0.32px;
+  margin: 0;
+}
+
 /* Table */
 .tableContainer {
   width: 901px;
