@@ -262,6 +262,35 @@
   color: #FFF;
 }
 
+/* Users Tab */
+.usersTabContainer {
+  width: 901px;
+}
+
+.usersTabHeader {
+  margin-bottom: 32px;
+}
+
+.usersTabTitle {
+  color: #545F71;
+  font-family: Inter, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 36px;
+  letter-spacing: -0.64px;
+  margin: 0 0 8px 0;
+}
+
+.usersTabSubtitle {
+  color: #9BA5B7;
+  font-family: Inter, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 22px;
+  letter-spacing: -0.32px;
+  margin: 0;
+}
+
 /* Table */
 .tableContainer {
   width: 901px;
@@ -329,12 +358,17 @@
   .mainContent {
     max-width: calc(100% - 337px - 25px);
   }
-  
+
+  .usersTabContainer {
+    width: 100%;
+    max-width: 901px;
+  }
+
   .tableContainer {
     width: 100%;
     max-width: 901px;
   }
-  
+
   .table {
     width: 100%;
   }
@@ -345,23 +379,23 @@
     height: auto;
     min-height: 100vh;
   }
-  
+
   .topNav {
     flex-direction: column;
     height: auto;
     gap: 12px;
     padding: 12px;
   }
-  
+
   .topNavLeft {
     width: 100%;
   }
-  
+
   .searchContainer {
     width: 100%;
     max-width: 100%;
   }
-  
+
   .sideNav {
     position: relative;
     left: 0;
@@ -371,7 +405,7 @@
     margin: 12px;
     margin-bottom: 0;
   }
-  
+
   .mainContent {
     position: relative;
     left: 0;
@@ -380,20 +414,24 @@
     max-width: 100%;
     padding: 12px;
   }
-  
+
+  .usersTabContainer {
+    width: 100%;
+  }
+
   .accountSummaryCards {
     flex-direction: column;
     gap: 16px;
   }
-  
+
   .accountCard {
     width: 100%;
   }
-  
+
   .tableContainer {
     overflow-x: auto;
   }
-  
+
   .table {
     min-width: 600px;
   }
