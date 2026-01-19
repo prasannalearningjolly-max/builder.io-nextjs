@@ -1,5 +1,5 @@
 "use client";
-import React from "react";
+import React, { useState } from "react";
 import styles from "./styles.module.css";
 
 interface TableRow {
@@ -14,10 +14,23 @@ interface DashboardProps {
 }
 
 function Dashboard({ balance = "$ 1,893.44" }: DashboardProps) {
+  const [activeTab, setActiveTab] = useState<"dashboard" | "users">("dashboard");
+
   const tableData: TableRow[] = [
     { id: 1, name: "Darlene Robertson", dateOfBirth: "02/07/1971", jobTitle: "Dog Trainer" },
     { id: 2, name: "Ronald Richards", dateOfBirth: "28/03/1968", jobTitle: "Marketing Head" },
     { id: 3, name: "Jenone Bell", dateOfBirth: "12/08/1985", jobTitle: "President of Sales" },
+  ];
+
+  const usersData: TableRow[] = [
+    { id: 1, name: "Alice Johnson", dateOfBirth: "15/03/1990", jobTitle: "Software Engineer" },
+    { id: 2, name: "Bob Smith", dateOfBirth: "22/07/1988", jobTitle: "Product Manager" },
+    { id: 3, name: "Carol Williams", dateOfBirth: "10/11/1992", jobTitle: "UX Designer" },
+    { id: 4, name: "David Brown", dateOfBirth: "05/01/1985", jobTitle: "DevOps Engineer" },
+    { id: 5, name: "Emma Davis", dateOfBirth: "18/05/1991", jobTitle: "Data Analyst" },
+    { id: 6, name: "Frank Miller", dateOfBirth: "09/09/1987", jobTitle: "QA Engineer" },
+    { id: 7, name: "Grace Lee", dateOfBirth: "28/12/1993", jobTitle: "Frontend Developer" },
+    { id: 8, name: "Henry Taylor", dateOfBirth: "14/02/1989", jobTitle: "Backend Developer" },
   ];
 
   return (
